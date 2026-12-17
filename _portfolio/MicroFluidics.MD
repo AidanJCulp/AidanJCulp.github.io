@@ -1,6 +1,6 @@
 ---
 title: "Microfluidics"
-excerpt: "Microfluidics project using two levels of pinch flow fractionation"
+excerpt: "Microfluidics project using two levels of pinch flow fractionation to separate small and large particles."
 
 header:
   image: /assets/img/FluidicsCast.jpeg
