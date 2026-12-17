@@ -62,7 +62,21 @@ gallery:
 
 ---
 
-# Gallery
+# Functional Testing
+
+## Truck Pivot and Steering
+
+Demonstrates the turning motion of the generatively designed truck. The hanger rotates about the pivot interface and compresses the bushings around the kingpin, demonstrating the clearance required for steering.
+
+![Truck Pivot and Steering](/assets/img/Pivot.gif)
+
+## Motor and Belt Rotation
+
+Demonstrates the rotation of the motor pulley, timing belt, and driven wheel. This test demonstrates the functionality of the integrated motor mount and the clearance between the drivetrain and the optimized hanger.
+
+![Motor and Belt Rotation](/assets/img/MotorRotation.gif)
+
+---
 
 ---
 
