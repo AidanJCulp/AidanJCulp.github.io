@@ -25,6 +25,7 @@ gallery:
 
   I chose my load cases by considering which simulation the longboard would encounter. The 6 crucial cases I decided to use are normal riding, turning left, turning right, maximum acceleration, bumpy roads, and braking. These cases represent the weight of the rider, the force of the belt, the impact of turns, and the effect of an uneven ground. I used vertical forces, lateral forces, torques, and belt forces to generate my model.
 
+---
 ## Applied Forces
 
 | Name of Force | Magnitude | Location | Short Rationale |
@@ -44,12 +45,14 @@ gallery:
 ---
 ## Generative Design Results
 
+---
 ### Comparison Between the ALSi10Mg and 17-4 PH Outcomes
 
   I ran the study with an aluminum alloy (ALSi10Mg) and a stainless steel (17-4 PH). The stainless steel has around 3x the density of the aluminum alloy (7.8 to 2.67 grams per centimeter cubed), which would impact the generation of the trucks. After the generation of the trucks, the aluminum alloy had a mass of 146.14 grams and a volume of 54.734 centimeters cubed. The stainless steel trucks had a mass of 424.563 grams and 54.431 centimeters cubed.
 
   The volumes of the two designs are almost identical. While there are a few qualitative differences to the parts, they look nearly identical. However, in line with the difference in density, the stainless steel trucks weigh around 3x the weight of the aluminum alloy trucks. The stainless steel version will likely have preferable strength, stiffness, and durability while the allure of the aluminum alloy is its decreased mass. For a casual rider, the aluminum alloy trucks would likely be preferred.
 
+---
 ### AlSi10Mg Aluminum
 
 <iframe
@@ -62,6 +65,7 @@ gallery:
 
 [Open Aluminum Model in Fusion](https://a360.co/4kh9037)
 
+---
 ### 17-4 PH Stainless Steel
 
 <iframe
@@ -74,17 +78,17 @@ gallery:
 
 [Open Stainless Steel Model in Fusion](https://a360.co/4tZT3l0)
 
-
 ---
-
 ## Functional Testing
 
+---
 ### Truck Pivot and Steering
 
 Demonstrates the turning motion of the generatively designed truck. The hanger rotates about the pivot interface and compresses the bushings around the kingpin, demonstrating the clearance required for steering.
 
 ![Truck Pivot and Steering](/assets/img/Pivot.gif)
 
+---
 ### Motor and Belt Rotation
 
 Demonstrates the rotation of the motor pulley, timing belt, and driven wheel. This test demonstrates the functionality of the integrated motor mount and the clearance between the drivetrain and the optimized hanger.
@@ -92,14 +96,12 @@ Demonstrates the rotation of the motor pulley, timing belt, and driven wheel. Th
 ![Motor and Belt Rotation](/assets/img/MotorRotation.gif)
 
 ---
-
 ## Gallery
 
 {% include gallery caption="The powder bed fusion printed skateboard truck hanger and the completed longboard assembly." %}
 
 
 ---
-
 # References
 
 * [Optimization of Large-scale Aeroengine Parts Produced by Additive Manufacturing](https://www.research.autodesk.com/publications/optimization-of-large-scale-aeroengine-parts-produced-by-additive-manufacturing)
