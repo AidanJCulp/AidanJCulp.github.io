@@ -17,7 +17,6 @@ gallery:
 
   My longboard component draws on the same advantages from the GE Aerospace TCF. My main goal with the longboard trucks is to combine the components and function of a powered board. In addition, by using generative design and PBF, I aim to decrease the mass and increase the strength of the trucks. Generative design is necessary for this project as it brings the capabilities for my customization.
 
-
 ---
 ## Combined Loading Conditions
 
@@ -45,14 +44,12 @@ gallery:
 ---
 ## Generative Design Results
 
----
 ### Comparison Between the ALSi10Mg and 17-4 PH Outcomes
 
   I ran the study with an aluminum alloy (ALSi10Mg) and a stainless steel (17-4 PH). The stainless steel has around 3x the density of the aluminum alloy (7.8 to 2.67 grams per centimeter cubed), which would impact the generation of the trucks. After the generation of the trucks, the aluminum alloy had a mass of 146.14 grams and a volume of 54.734 centimeters cubed. The stainless steel trucks had a mass of 424.563 grams and 54.431 centimeters cubed.
 
   The volumes of the two designs are almost identical. While there are a few qualitative differences to the parts, they look nearly identical. However, in line with the difference in density, the stainless steel trucks weigh around 3x the weight of the aluminum alloy trucks. The stainless steel version will likely have preferable strength, stiffness, and durability while the allure of the aluminum alloy is its decreased mass. For a casual rider, the aluminum alloy trucks would likely be preferred.
 
----
 ### AlSi10Mg Aluminum
 
 <iframe
@@ -65,7 +62,6 @@ gallery:
 
 [Open Aluminum Model in Fusion](https://a360.co/4kh9037)
 
----
 ### 17-4 PH Stainless Steel
 
 <iframe
@@ -81,7 +77,6 @@ gallery:
 ---
 ## Functional Testing
 
----
 ### Truck Pivot and Steering
 
 Demonstrates the turning motion of the generatively designed truck. The hanger rotates about the pivot interface and compresses the bushings around the kingpin, demonstrating the clearance required for steering.
@@ -95,12 +90,10 @@ Demonstrates the rotation of the motor pulley, timing belt, and driven wheel. Th
 
 ![Motor and Belt Rotation](/assets/img/MotorRotation.gif)
 
----
 ## Benefits of Generative Design
 
   When the loads are well defined and carefully considered, generative design is a very useful tool when the part is manufactured using PBF. The main benefits of generative design are a stronger structure, decreased weight, and component consolidation. A stronger structure can allow for better performance, a lower risk of failure, and a longer lasting part. Decreased weight makes motion and acceleration easier and reduces the energy required to sustain motion. For example, the stainless-steel trucks would require more energy to accelerate it than the aluminum alloy trucks. Finally, component consolidation reduces assembly labor and manufacturing complexity. Several parts are fastened into a single piece, which moves the manufacturing complexity from a part assembly to the PBF process.
 
----
 ## Drawbacks of Generative Design
 
   There are several limitations to generative design. For example, conventional PBF machines have a limited build volume. Large, optimized parts will need to be split up into sections unless the manufacturer has access to a large-format system like the GE Atlas. In addition, there are extensive post-processing and inspection requirements. Metal PBF machines, metal powders, and operators are a large investment, so generative design will result in a high cost per part. Finally, consolidating components may make individual component replacement and repair more difficult.
