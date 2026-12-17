@@ -1,6 +1,6 @@
 ---
 title: "Generative Design Trucks Project"
-excerpt: "A lightweight skateboard truck hanger with an integrated motor mount optimized using generative design and powder bed fusion."
+excerpt: "A lightweight skateboard trucks with an integrated motor mount optimized using generative design and powder bed fusion."
 
 header:
   image: /assets/img/GenHangerRender.png
