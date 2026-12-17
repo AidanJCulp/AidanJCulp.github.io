@@ -3,8 +3,8 @@ title: "Generative Design Truck Project"
 excerpt: "A lightweight skateboard truck hanger with an integrated motor mount optimized using generative design and powder bed fusion."
 
 header:
-  image: /assets/img/PliersRender.png
-  teaser: /assets/img/PliersStill.jpeg
+  image: /assets/img/GenHangerRender.png
+  teaser: /assets/img/.jpeg
 
 gallery:
   - image_path: assets/img/Pivot.gif
@@ -63,5 +63,4 @@ gallery:
 
 # References
 
-* [Needle-Nose Print-in-Place Pliers — MakerWorld](https://makerworld.com/en/models/1036900-pliers-needle-nose-print-in-place-three-sizes#profileId-1020896)
-* [3D-Printable Pliers — MakerWorld](https://makerworld.com/en/models/649072-pliers-3d-printable-tool#profileId-576450)
+* [Optimization of Large-scale Aeroengine Parts Produced by Additive Manufacturing](https://www.research.autodesk.com/publications/optimization-of-large-scale-aeroengine-parts-produced-by-additive-manufacturing)
