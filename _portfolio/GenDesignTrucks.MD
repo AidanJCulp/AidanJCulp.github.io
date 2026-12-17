@@ -96,10 +96,29 @@ Demonstrates the rotation of the motor pulley, timing belt, and driven wheel. Th
 ![Motor and Belt Rotation](/assets/img/MotorRotation.gif)
 
 ---
+## Benefits of Generative Design
+
+  When the loads are well defined and carefully considered, generative design is a very useful tool when the part is manufactured using PBF. The main benefits of generative design are a stronger structure, decreased weight, and component consolidation. A stronger structure can allow for better performance, a lower risk of failure, and a longer lasting part. Decreased weight makes motion and acceleration easier and reduces the energy required to sustain motion. For example, the stainless-steel trucks would require more energy to accelerate it than the aluminum alloy trucks. Finally, component consolidation reduces assembly labor and manufacturing complexity. Several parts are fastened into a single piece, which moves the manufacturing complexity from a part assembly to the PBF process.
+
+---
+## Drawbacks of Generative Design
+
+  There are several limitations to generative design. For example, conventional PBF machines have a limited build volume. Large, optimized parts will need to be split up into sections unless the manufacturer has access to a large-format system like the GE Atlas. In addition, there are extensive post-processing and inspection requirements. Metal PBF machines, metal powders, and operators are a large investment, so generative design will result in a high cost per part. Finally, consolidating components may make individual component replacement and repair more difficult.
+
+---
+## Useful Generative Design Applications
+
+  The requirements for using generative design in a field, as seen in the benefits and drawbacks, is one that can afford expensive machinery, where mass and performance have high cost value, and where combining parts is critical to design. Based on these criteria, the most likely applications for generative design are in aerospace, space, motorsports, and potentially medical device manufacturers.
+
+---
+## Conclusion
+
+	Generative design when paired with powder bed fusion has the possibility to produce lighter, stronger, more consolidated, and more geometrically complex parts than allowed by traditional methods. My longboard trucks generative study demonstrated that material choice and load cases can impact the quality of the resulting design. Generative design gives the user the capability to build custom parts best fit to their specific situation.
+
+---
 ## Gallery
 
 {% include gallery caption="The powder bed fusion printed skateboard truck hanger and the completed longboard assembly." %}
-
 
 ---
 # References
