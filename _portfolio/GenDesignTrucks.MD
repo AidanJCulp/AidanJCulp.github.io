@@ -64,8 +64,6 @@ gallery:
 
 # Gallery
 
-{% include gallery caption="3D-Printed Pliers — Design Iterations and Final Prototype" %}
-
 ---
 
 # References
