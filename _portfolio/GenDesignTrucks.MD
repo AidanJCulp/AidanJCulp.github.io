@@ -7,10 +7,11 @@ header:
   teaser: /assets/img/PliersStill.jpeg
 
 gallery:
-  - image_path: assets/img/PliersStill.jpeg
-  - image_path: assets/img/OldCompressor.jpeg
-  - image_path: assets/img/PliersRender.png
-  - image_path: assets/img/EllipsePivotAssembly.png
+  - image_path: assets/img/Pivot.gif
+  - image_path: assets/img/MotorRotation.gif
+  - image_path: assets/img/TruckIRL.jpeg
+  - image_path: assets/img/GenHangerRender.png
+  - image_path: assets/img/PowderPrint.jpeg
 
 ---
 ## Combined Loading Conditions
