@@ -112,8 +112,8 @@ Demonstrates the rotation of the motor pulley, timing belt, and driven wheel. Th
 
 ---
 ## Conclusion
-
-	Generative design when paired with powder bed fusion has the possibility to produce lighter, stronger, more consolidated, and more geometrically complex parts than allowed by traditional methods. My longboard trucks generative study demonstrated that material choice and load cases can impact the quality of the resulting design. Generative design gives the user the capability to build custom parts best fit to their specific situation.
+  
+  Generative design when paired with powder bed fusion has the possibility to produce lighter, stronger, more consolidated, and more geometrically complex parts than allowed by traditional methods. My longboard trucks generative study demonstrated that material choice and load cases can impact the quality of the resulting design. Generative design gives the user the capability to build custom parts best fit to their specific situation.
 
 ---
 ## Gallery
