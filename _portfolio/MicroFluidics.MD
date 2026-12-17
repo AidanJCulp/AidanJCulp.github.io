@@ -20,10 +20,6 @@ Pinch flow fractionation (PFF) is a technique using diffusion to separate partic
 ### Enhanced Pinch Flow Fractionation
 Enhanced pinch flow fractionation (EPFF) further separates particles by creating a new pinched region that leads to a new diffusion region. The small and large particles both separate after the original pinch flow and enter the second pinched region at a greater distance apart then in the initial pinched region. When diffusion happens again, the already greater separation between the two particles increases, making it easier to capture particles of different sizes.
 
-<p align="center">
-  <img src="{{ '/assets/img/FluidicsCast.jpeg' | relative_url }}" alt="Microfluidic Cast" width="500">
-</p>
-
 ### Application of PFF
 One application of pinched flow fractionation is in sorting white blood cells out from other particles. For example, in one study, they used mock beads to simulate sorting 10 μm white blood cells from 3.5 μm milk fat globules and 30 μm cancer cells in dairy cows. They found that the microfluidic device was successful at separating the 10 and 30 μm particles. The main benefit for using PFF over other techniques such as filters is cell vitality. Filters can provide more resistance and damage to cells than would be found using pinched flow fractionation.
 
@@ -41,9 +37,8 @@ One application of pinched flow fractionation is in sorting white blood cells ou
 ## Design 
 When designing the enhanced pinch section, I calculated the height of the particles after diffusion out of the pinch section using the pinch width and their radius. By using the lowest height of a particle as the bottom of the enhanced pinch section, all of the particles would travel through the enhanced pinch section.
 
-![Microfluidic Drawing](/assets/img/FluidicsDraw.jpeg)
 <p align="center">
-  <img src="{{ '/assets/img/FluidicsDraw.jpeg' | relative_url }}" alt="Microfluidic Drawing" width="500">
+  <img src="{{ '/assets/img/FluidicsDraw.png' | relative_url }}" alt="Microfluidic Drawing" width="500">
 </p>
 
 To design outlet boundaries for small particles, large particles, and buffer flow, I needed to estimate the particle locations at the end of the fluidic device. Using the height of particles before they entered the enhanced pinch section, I calculated the positions of the particles after they diffused out of the enhanced pinch. After finding the midpoint between the largest small particle and the smallest large particle, I established this point as the center of the boundary between small and large particles outflow. I then placed the center of the boundary between the buffer flow and the large particles at the top of the divider. I centered the outlets between the boundary points to reduce any potential flow resistance.
