@@ -4,7 +4,7 @@ excerpt: "A lightweight skateboard truck hanger with an integrated motor mount o
 
 header:
   image: /assets/img/GenHangerRender.png
-  teaser: /assets/img/.jpeg
+  teaser: /assets/img/TruckIRL.jpeg
 
 gallery:
   - image_path: assets/img/Pivot.gif
