@@ -7,10 +7,7 @@ header:
   teaser: /assets/img/TruckIRL.jpeg
 
 gallery:
-  - image_path: assets/img/Pivot.gif
-  - image_path: assets/img/MotorRotation.gif
   - image_path: assets/img/TruckIRL.jpeg
-  - image_path: assets/img/GenHangerRender.png
   - image_path: assets/img/PowderPrint.jpeg
 
 ---
