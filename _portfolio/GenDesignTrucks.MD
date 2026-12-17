@@ -11,7 +11,19 @@ gallery:
   - image_path: assets/img/PowderPrint.jpeg
 
 ---
+## Applications of Powder Bed Fusion and Generative Design
+
+  The combination of powder bed fusion (PBF) and generative design has led to innovation in the aerospace industry. Generative design produces organic, load optimized geometries and PBF permits the manufacturing of geometrically complex parts that would be difficult to achieve in standard CAD and milling. A specific commercial example is the GE Aerospace Turbine Center Frame (TCF). The project focused on redesigning a TCF using generative design to optimize structural performance, airflow, and the amount of components used. Specific design objectives were to minimize mass and stiffness, maintain strength, and reduce pressure loss. It was manufactured using PBF and printed using GE Additive's large-format ATLAS machine.
+
+  My longboard component draws on the same advantages from the GE Aerospace TCF. My main goal with the longboard trucks is to combine the components and function of a powered board. In addition, by using generative design and PBF, I aim to decrease the mass and increase the strength of the trucks. Generative design is necessary for this project as it brings the capabilities for my customization.
+
+
+---
 ## Combined Loading Conditions
+
+  Accurate load cases are crucial in generative design studies. By simulating real-world forces and torques, load cases allow the model to iterate through different geometries until it reaches one that satisfies every condition set. With the goal of minimizing mass, we need the load forces to accurately determine how far we can decrease mass without a too-large risk of failure. 
+
+  I chose my load cases by considering which simulation the longboard would encounter. The 6 crucial cases I decided to use are normal riding, turning left, turning right, maximum acceleration, bumpy roads, and braking. These cases represent the weight of the rider, the force of the belt, the impact of turns, and the effect of an uneven ground. I used vertical forces, lateral forces, torques, and belt forces to generate my model.
 
 ## Applied Forces
 
@@ -31,6 +43,12 @@ gallery:
 
 ---
 ## Generative Design Results
+
+### Comparison Between the ALSi10Mg and 17-4 PH Outcomes
+
+  I ran the study with an aluminum alloy (ALSi10Mg) and a stainless steel (17-4 PH). The stainless steel has around 3x the density of the aluminum alloy (7.8 to 2.67 grams per centimeter cubed), which would impact the generation of the trucks. After the generation of the trucks, the aluminum alloy had a mass of 146.14 grams and a volume of 54.734 centimeters cubed. The stainless steel trucks had a mass of 424.563 grams and 54.431 centimeters cubed.
+
+  The volumes of the two designs are almost identical. While there are a few qualitative differences to the parts, they look nearly identical. However, in line with the difference in density, the stainless steel trucks weigh around 3x the weight of the aluminum alloy trucks. The stainless steel version will likely have preferable strength, stiffness, and durability while the allure of the aluminum alloy is its decreased mass. For a casual rider, the aluminum alloy trucks would likely be preferred.
 
 ### AlSi10Mg Aluminum
 
@@ -59,15 +77,15 @@ gallery:
 
 ---
 
-# Functional Testing
+## Functional Testing
 
-## Truck Pivot and Steering
+### Truck Pivot and Steering
 
 Demonstrates the turning motion of the generatively designed truck. The hanger rotates about the pivot interface and compresses the bushings around the kingpin, demonstrating the clearance required for steering.
 
 ![Truck Pivot and Steering](/assets/img/Pivot.gif)
 
-## Motor and Belt Rotation
+### Motor and Belt Rotation
 
 Demonstrates the rotation of the motor pulley, timing belt, and driven wheel. This test demonstrates the functionality of the integrated motor mount and the clearance between the drivetrain and the optimized hanger.
 
@@ -75,7 +93,7 @@ Demonstrates the rotation of the motor pulley, timing belt, and driven wheel. Th
 
 ---
 
-# Gallery
+## Gallery
 
 {% include gallery caption="The powder bed fusion printed skateboard truck hanger and the completed longboard assembly." %}
 
