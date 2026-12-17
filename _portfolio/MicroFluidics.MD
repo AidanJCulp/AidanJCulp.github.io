@@ -22,7 +22,7 @@ Pinch flow fractionation (PFF) is a technique using diffusion to separate partic
 Enhanced pinch flow fractionation (EPFF) further separates particles by creating a new pinched region that leads to a new diffusion region. The small and large particles both separate after the original pinch flow and enter the second pinched region at a greater distance apart then in the initial pinched region. When diffusion happens again, the already greater separation between the two particles increases, making it easier to capture particles of different sizes.
 
 <p align="center">
-  <img src="assets/img/FluidicsCast.jpeg" alt="Microfluidic Cast" width="500">
+  <img src="{{ '/assets/img/FluidicsCast.jpeg' | relative_url }}" alt="Microfluidic Cast" width="500">
 </p>
 
 ### Application of PFF
