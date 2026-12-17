@@ -11,7 +11,6 @@ gallery:
   - image_path: assets/img/FluidicsDraw.jpeg
   - image_path: assets/img/FluidicsMold.jpeg
 
----
 ## Introduction
 
 ---
@@ -43,16 +42,25 @@ One application of pinched flow fractionation is in sorting white blood cells ou
 When designing the enhanced pinch section, I calculated the height of the particles after diffusion out of the pinch section using the pinch width and their radius. By using the lowest height of a particle as the bottom of the enhanced pinch section, all of the particles would travel through the enhanced pinch section.
 
 ![Microfluidic Drawing](/assets/img/FluidicsDraw.jpeg)
+<p align="center">
+  <img src="{{ '/assets/img/FluidicsDraw.jpeg' | relative_url }}" alt="Microfluidic Drawing" width="500">
+</p>
 
 To design outlet boundaries for small particles, large particles, and buffer flow, I needed to estimate the particle locations at the end of the fluidic device. Using the height of particles before they entered the enhanced pinch section, I calculated the positions of the particles after they diffused out of the enhanced pinch. After finding the midpoint between the largest small particle and the smallest large particle, I established this point as the center of the boundary between small and large particles outflow. I then placed the center of the boundary between the buffer flow and the large particles at the top of the divider. I centered the outlets between the boundary points to reduce any potential flow resistance.
 
-![Microfluidic Testing](/assets/img/FluidicsTesting.jpeg)
-![Microfluidic Setup](/assets/img/FluidicsSetup.jpeg)
+<p align="center">
+  <img src="{{ '/assets/img/FluidicsTesting.jpeg' | relative_url }}" alt="Microfluidic Testing" width="400">
+</p>
 
 To ensure that each outlet received the same flow rate I found the distances at the entrance of each outlet and across the fluidic device. By dividing each distance by the total distance, I was able to determine the flow ratio for each outlet.
 
+<p align="center">
+  <img src="{{ '/assets/img/FluidicsSetup.jpeg' | relative_url }}" alt="Microfluidic Setup" width="400">
+</p>
+
 ---
-## Instructions 
+## Instructions
+
 | Step | Process | Instructions |
 | :---: | :--- | :--- |
 | 1 | CAD Modeling | Design the mold in Autodesk Fusion with a minimum channel height of 100 μm. |
