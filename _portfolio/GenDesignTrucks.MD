@@ -75,6 +75,11 @@ Demonstrates the rotation of the motor pulley, timing belt, and driven wheel. Th
 
 ---
 
+# Gallery
+
+{% include gallery caption="The powder bed fusion printed skateboard truck hanger and the completed longboard assembly." %}
+
+
 ---
 
 # References
