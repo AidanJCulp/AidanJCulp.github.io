@@ -14,7 +14,7 @@ gallery:
 ## Final CAD Model
 
 <iframe
-  src="https://a360.co/49o4SZ1?mode=embed"
+  src="https://a360.co/4u512NW?mode=embed"
   width="100%"
   height="600"
   frameborder="0"
