@@ -67,6 +67,10 @@ In addition, the current design positions the ultrasound probe extending outward
 
 A fundamental problem with my design is that its focus is a rigid form-fit, whereas skin and soft tissue are elastic. In the future, I would explore compliant or adjustable materials to accommodate deformation of the hand while maintaining rigidity at the probe.
 
+<p align="center">
+  <img src="{{ '/assets/img/ProstheticSolo.jpeg' | relative_url }}" alt="Prosthetic" width="500">
+</p>
+
 ---
 ## Materials
 
