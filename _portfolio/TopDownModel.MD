@@ -9,3 +9,18 @@ header:
 gallery:
   - image_path: assets/img/ProstheticWrist.jpeg
   - image_path: assets/img/ProstheticSolo.jpeg
+
+---
+## Final CAD Model
+
+<iframe
+  src="https://a360.co/49o4SZ1?mode=embed"
+  width="100%"
+  height="600"
+  frameborder="0"
+  allowfullscreen>
+</iframe>
+
+[Open CAD Model in Fusion](https://a360.co/49o4SZ1)
+
+---
