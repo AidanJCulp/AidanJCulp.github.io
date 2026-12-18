@@ -3,8 +3,8 @@ title: "Ultrasound Probe Prosthetic"
 excerpt: "A prosthetic design designed to fit various ultrasound probes for a nurse with a partially amputated hand."
 
 header:
-  image: /assets/img/ProstheticSolo.jpeg
-  teaser: /assets/img/ProstheticHeader.jpeg
+  image: /assets/img/ProstheticHeader.jpeg
+  teaser: /assets/img/ProstheticSolo.jpeg
 
 gallery:
   - image_path: assets/img/ProstheticWrist.jpeg
