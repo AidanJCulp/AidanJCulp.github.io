@@ -23,4 +23,8 @@ gallery:
 
 [Open CAD Model in Fusion](https://a360.co/49o4SZ1)
 
+<p align="center">
+  <img src="{{ '/assets/img/ProstheticWrist.jpeg' | relative_url }}" alt="Prosthetic Wrist" width="500">
+</p>
+
 ---
