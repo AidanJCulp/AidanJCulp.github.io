@@ -22,6 +22,10 @@ The primary design parameters for the prosthetic were that it must be quick to e
 
 I used Fusion 360’s hybrid modelling feature to design the prosthetic. This modeling approach was crucial for establishing geometric relationships between components and ensuring that the prosthetic was customized to the nurse.
 
+<p align="center">
+  <img src="{{ '/assets/img/ProstheticWrist.jpeg' | relative_url }}" alt="Prosthetic Wrist" width="500">
+</p>
+
 ### Wrist Component
 
 I was provided a 3D scan of Ellie’s forearm and palm. Using this scan as a reference, I selected three ideal points to establish a plane at a location for a wrist bracelet. I then created offset planes in front of and behind the original wrist plane.
@@ -49,8 +53,25 @@ I positioned the ultrasound probes relative to the hand assembly. Once the probe
 
 [Open CAD Model in Fusion](https://a360.co/49o4SZ1)
 
-<p align="center">
-  <img src="{{ '/assets/img/ProstheticWrist.jpeg' | relative_url }}" alt="Prosthetic Wrist" width="500">
-</p>
+---
+## Design Rationale and Functional Testing
+
+Going into this project, I prioritized rigidity and stability. My main goals were to establish a secure fit between the prosthetic, the hand, and the probe. I also wanted the prosthetic to be easily customizable and attachable without requiring assistance. I intentionally avoided adding degrees of freedom into the design. I thought that additional moving components could reduce rigidity and create additional points of failure. A rigid connection allows Ellie to control the ultrasound probe directly through the movement of her wrist and forearm.
+
+---
+## Limitations and Future Improvements
+
+After testing, I need to reduce the tolerances between the connector and the hand component to establish a more secure connection and reduce unwanted movement.
+
+In addition, the current design positions the ultrasound probe extending outward from Ellie's hand. However, she prefers for the probe to be positioned against her palm and oriented downward. This configuration could provide a more natural operating position.
+
+A fundamental problem with my design is that its focus is a rigid form-fit, whereas skin and soft tissue are elastic. In the future, I would explore compliant or adjustable materials to accommodate deformation of the hand while maintaining rigidity at the probe.
+
+---
+## Materials
+
+I utilized powder printing to manufacture the prosthetic because of its compatibility with complex geometries. The powder printer used nylon which provides strength, durability, and flexibility. This flexibility helped accommodate the hand during attachment while maintaining rigidity during usage. An elastic strap was incorporated into the design to secure the prosthetic and the probe.
+
+Because the prosthetic would be used in a healthcare environment, skin compatibility and sterilizability are crucial. The nylon would need to be tested for disinfectant wipe compatibility and prolonged skin contact. For clinical use, the strap would ideally be removable, replaceable, and compatible with the required cleaning procedures.
 
 ---
